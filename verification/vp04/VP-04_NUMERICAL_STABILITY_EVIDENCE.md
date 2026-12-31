@@ -81,14 +81,17 @@ All four comparisons met the defined screening thresholds.
 
 ## 6. Evidence Summary
 
-Separate observed test suites:
+Observed test-suite results:
 
-- RMSNorm and SwiGLU core suite: 22 PASS
-- Independent gradient audit: 3 PASS
-- BF16 numerical error audit: 4 PASS
+- Main RMSNorm/SwiGLU validation script: 22 PASS.
+  This includes gradient and BF16 comparison checks.
+- Independent gradient audit: 3 PASS.
+- Standalone BF16 numerical error audit: 4 PASS.
 
-These are separate test-suite results and are not a claim
-of complete Transformer validation.
+Some test objectives overlap across these suites.
+The counts must not be interpreted as 29 unique test cases.
+
+These results are limited to the documented CPU prototype scope.
 
 ## 7. Limitations
 
