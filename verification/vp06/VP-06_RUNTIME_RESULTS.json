@@ -1,0 +1,57 @@
+{
+  "document_id": "HZN-TECH-002-VP-EV-006",
+  "test_group": "VP-06",
+  "timestamp_utc": "2026-12-31T09:31:08.693501+00:00",
+  "python": "3.12.3",
+  "pytorch": "2.16.0+cpu",
+  "device": "CPU",
+  "cuda_available": false,
+  "results": [
+    {
+      "test_id": "VP06-ENV-01",
+      "description": "Python and PyTorch environment",
+      "status": "PASS",
+      "detail": "Python=3.12.3, PyTorch=2.16.0+cpu, Platform=Linux-6.8.0-1073-azure-x86_64-with-glibc2.39, Device=CPU"
+    },
+    {
+      "test_id": "VP06-API-01",
+      "description": "Required PyTorch API availability",
+      "status": "PASS",
+      "detail": "{'scaled_dot_product_attention': True, 'layer_norm': True, 'rms_norm': True, 'silu': True, 'linear': True}"
+    },
+    {
+      "test_id": "VP06-KRN-01",
+      "description": "FP32 CPU operation compatibility",
+      "status": "PASS",
+      "detail": "matmul=(2, 8, 16), linear=(2, 8, 16), layer_norm=(2, 8, 16)"
+    },
+    {
+      "test_id": "VP06-KRN-02",
+      "description": "RMSNorm and SwiGLU API smoke check",
+      "status": "PASS",
+      "detail": "Finite outputs; API compatibility only"
+    },
+    {
+      "test_id": "VP06-DTYPE-01",
+      "description": "BF16 CPU operation compatibility",
+      "status": "PASS",
+      "detail": "Output dtype=torch.bfloat16, shape=(8, 8)"
+    },
+    {
+      "test_id": "VP06-AUTO-01",
+      "description": "CPU BF16 autocast compatibility",
+      "status": "PASS",
+      "detail": "Output dtype=torch.bfloat16, shape=(4, 16)"
+    },
+    {
+      "test_id": "VP06-GPU-01",
+      "description": "CUDA availability",
+      "status": "BLOCKED",
+      "detail": "CUDA unavailable; GPU verification not performed"
+    }
+  ],
+  "pass_count": 6,
+  "fail_count": 0,
+  "blocked_count": 1,
+  "scope": "Framework and CPU operation compatibility smoke checks"
+}
