@@ -1,0 +1,449 @@
+{
+  "document_id": "HZN-TECH-002-VP-EV-007",
+  "verification": "VP-07 Integrated Evidence Audit",
+  "version": "1.0",
+  "timestamp_utc": "2027-01-01T05:11:04.419298+00:00",
+  "overall_status": "PASS_WITH_BLOCKERS",
+  "scope": "Integrated report, source-presence, syntax, provenance and consistency audit. Previous VP tests were not rerun.",
+  "governance": {
+    "hzn_tech_002": "OPEN",
+    "architecture_approval": "NOT GRANTED",
+    "native_model_coding_authorization": "NOT GRANTED"
+  },
+  "reports": {
+    "VP-01": {
+      "vp": "VP-01",
+      "report_path": "verification/vp01/VP-01_PARAMETER_ARITHMETIC_EVIDENCE.md",
+      "report_present": true,
+      "document_id": "HZN-TECH-002-VP-EV-001",
+      "recorded_status": "PASS",
+      "source_paths": [
+        "verification/vp01/parameter_calculator.py"
+      ]
+    },
+    "VP-02": {
+      "vp": "VP-02",
+      "report_path": "verification/vp02/VP-02_TENSOR_SHAPE_EVIDENCE.md",
+      "report_present": true,
+      "document_id": "HZN-TECH-002-VP-EV-002",
+      "recorded_status": "PASS",
+      "source_paths": [
+        "verification/vp02/tensor_shape_validation.py"
+      ]
+    },
+    "VP-03": {
+      "vp": "VP-03",
+      "report_path": "verification/vp03/VP-03_GQA_ROPE_EVIDENCE.md",
+      "report_present": true,
+      "document_id": "HZN-TECH-002-VP-EV-003",
+      "recorded_status": "PASS",
+      "source_paths": [
+        "verification/vp03/gqa_rope_validation.py"
+      ]
+    },
+    "VP-04": {
+      "vp": "VP-04",
+      "report_path": "verification/vp04/VP-04_NUMERICAL_STABILITY_EVIDENCE.md",
+      "report_present": true,
+      "document_id": "HZN-TECH-002-VP-EV-004",
+      "recorded_status": "PASS — CPU Prototype Scope Only",
+      "source_paths": [
+        "verification/vp04/rmsnorm_swiglu_validation.py",
+        "verification/vp04/gradient_audit.py",
+        "verification/vp04/bf16_error_audit.py"
+      ]
+    },
+    "VP-05": {
+      "vp": "VP-05",
+      "report_path": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md",
+      "report_present": true,
+      "document_id": "HZN-TECH-002-VP-EV-005",
+      "recorded_status": "PASS — CPU Synthetic Prototype Scope Only",
+      "source_paths": []
+    },
+    "VP-06": {
+      "vp": "VP-06",
+      "report_path": "verification/vp06/VP-06_EVIDENCE_REPORT.md",
+      "report_present": true,
+      "document_id": "HZN-TECH-002-VP-EV-006",
+      "recorded_status": "PASS",
+      "source_paths": [
+        "verification/vp06/vp06_framework_kernel_audit.py"
+      ]
+    }
+  },
+  "source_manifest": [
+    {
+      "package": "VP-01",
+      "path": "verification/vp01/parameter_calculator.py",
+      "present": true,
+      "syntax_status": "PASS",
+      "sha256": "182d83e9754b17b806d1058cc22cd06cfebcbee401988182e7d959629165298b"
+    },
+    {
+      "package": "VP-02",
+      "path": "verification/vp02/tensor_shape_validation.py",
+      "present": true,
+      "syntax_status": "PASS",
+      "sha256": "54cc792839c3e1c3c1c26a995e8a7222b88c1c3a8577efbe3268b40ddb889ddf"
+    },
+    {
+      "package": "VP-03",
+      "path": "verification/vp03/gqa_rope_validation.py",
+      "present": true,
+      "syntax_status": "PASS",
+      "sha256": "6aa9bfaef21a7b9ceaae4116b504c079908b95a39da87cd97b997f7bc12caf63"
+    },
+    {
+      "package": "VP-04",
+      "path": "verification/vp04/rmsnorm_swiglu_validation.py",
+      "present": true,
+      "syntax_status": "PASS",
+      "sha256": "9a671167bc042f10a37fb902326e4d9c8429f070a25806ea179aaa3556754c8d"
+    },
+    {
+      "package": "VP-04",
+      "path": "verification/vp04/gradient_audit.py",
+      "present": true,
+      "syntax_status": "PASS",
+      "sha256": "b0cf3c627bbf28288816d7f90368b903330b297c48696c5ce54760518b6c12fd"
+    },
+    {
+      "package": "VP-04",
+      "path": "verification/vp04/bf16_error_audit.py",
+      "present": true,
+      "syntax_status": "PASS",
+      "sha256": "c79db2405651ea0714946d90620554e65bbebc363909ad39af39c3125cc397c6"
+    },
+    {
+      "package": "VP-06",
+      "path": "verification/vp06/vp06_framework_kernel_audit.py",
+      "present": true,
+      "syntax_status": "PASS",
+      "sha256": "62ff3d0574aa1acad57e248bb5d0b9faffb28d010b21d814dbef5d085699af30"
+    }
+  ],
+  "environment_matrix": {
+    "VP-01": {
+      "report_path": "verification/vp01/VP-01_PARAMETER_ARITHMETIC_EVIDENCE.md",
+      "python": "3.14.2",
+      "pytorch": null,
+      "numpy": null,
+      "device": null,
+      "cuda": null,
+      "workspace": "horizon-v1-verification"
+    },
+    "VP-02": {
+      "report_path": "verification/vp02/VP-02_TENSOR_SHAPE_EVIDENCE.md",
+      "python": "3.12.3",
+      "pytorch": "2.16.0+cpu",
+      "numpy": "2.6.0",
+      "device": "CPU",
+      "cuda": "Unavailable",
+      "workspace": "horizen-v1-verification"
+    },
+    "VP-03": {
+      "report_path": "verification/vp03/VP-03_GQA_ROPE_EVIDENCE.md",
+      "python": "3.12.3",
+      "pytorch": "2.16.0+cpu",
+      "numpy": null,
+      "device": "CPU",
+      "cuda": "Unavailable",
+      "workspace": "horizen-v1-verification"
+    },
+    "VP-04": {
+      "report_path": "verification/vp04/VP-04_NUMERICAL_STABILITY_EVIDENCE.md",
+      "python": "3.12.3",
+      "pytorch": "2.16.0+cpu",
+      "numpy": "2.6.0",
+      "device": "CPU",
+      "cuda": "Unavailable",
+      "workspace": "horizen-v1-verification"
+    },
+    "VP-05": {
+      "report_path": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md",
+      "python": "3.12.3",
+      "pytorch": "2.16.0+cpu",
+      "numpy": null,
+      "device": "CPU",
+      "cuda": "False",
+      "workspace": "horizen-v1-verification"
+    },
+    "VP-06": {
+      "report_path": "verification/vp06/VP-06_EVIDENCE_REPORT.md",
+      "python": "3.12.3",
+      "pytorch": "2.16.0+cpu",
+      "numpy": null,
+      "device": "CPU",
+      "cuda": "False",
+      "workspace": "Separate Verification Workspace"
+    }
+  },
+  "vp04_overlap_audit": {
+    "overlap_disclosure": "PRESENT"
+  },
+  "vp05_provenance_and_dimension_audit": {
+    "inline_batch_source": "NOT RETAINED — DISCLOSED GAP",
+    "raw_machine_log": "NOT RETAINED — DISCLOSED GAP",
+    "reported_42_case_result": "42 PASS / 0 FAIL — REPORT CLAIM ONLY",
+    "head_dimension_16": "DISCLOSED",
+    "head_dimension_128_integration": "NOT ESTABLISHED — DISCLOSED LIMITATION"
+  },
+  "vp06_integrity_audit": {
+    "json_valid": true,
+    "test_ids_unique": true,
+    "test_ids_expected": true,
+    "status_values_valid": true,
+    "counters_consistent": true,
+    "cuda_consistent": true,
+    "report_json_row_consistency": "PASS",
+    "source_test_id_presence": "PASS"
+  },
+  "git_metadata": {
+    "commit_sha": "e7c562c3dce4bbcfd6029ab1a6f0968bafda73c3",
+    "working_tree": "DIRTY",
+    "detail": null
+  },
+  "check_summary": {
+    "PASS": 38,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_VERIFIABLE": 1
+  },
+  "checks": [
+    {
+      "check_id": "VP-01-REPORT-01",
+      "status": "PASS",
+      "detail": "Evidence report exists and is readable.",
+      "evidence": "verification/vp01/VP-01_PARAMETER_ARITHMETIC_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-01-META-01",
+      "status": "PASS",
+      "detail": "Expected evidence document ID found.",
+      "evidence": "verification/vp01/VP-01_PARAMETER_ARITHMETIC_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-01-META-02",
+      "status": "PASS",
+      "detail": "Recorded report status: PASS",
+      "evidence": "verification/vp01/VP-01_PARAMETER_ARITHMETIC_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-02-REPORT-01",
+      "status": "PASS",
+      "detail": "Evidence report exists and is readable.",
+      "evidence": "verification/vp02/VP-02_TENSOR_SHAPE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-02-META-01",
+      "status": "PASS",
+      "detail": "Expected evidence document ID found.",
+      "evidence": "verification/vp02/VP-02_TENSOR_SHAPE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-02-META-02",
+      "status": "PASS",
+      "detail": "Recorded report status: PASS",
+      "evidence": "verification/vp02/VP-02_TENSOR_SHAPE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-03-REPORT-01",
+      "status": "PASS",
+      "detail": "Evidence report exists and is readable.",
+      "evidence": "verification/vp03/VP-03_GQA_ROPE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-03-META-01",
+      "status": "PASS",
+      "detail": "Expected evidence document ID found.",
+      "evidence": "verification/vp03/VP-03_GQA_ROPE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-03-META-02",
+      "status": "PASS",
+      "detail": "Recorded report status: PASS",
+      "evidence": "verification/vp03/VP-03_GQA_ROPE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-04-REPORT-01",
+      "status": "PASS",
+      "detail": "Evidence report exists and is readable.",
+      "evidence": "verification/vp04/VP-04_NUMERICAL_STABILITY_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-04-META-01",
+      "status": "PASS",
+      "detail": "Expected evidence document ID found.",
+      "evidence": "verification/vp04/VP-04_NUMERICAL_STABILITY_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-04-META-02",
+      "status": "PASS",
+      "detail": "Recorded report status: PASS — CPU Prototype Scope Only",
+      "evidence": "verification/vp04/VP-04_NUMERICAL_STABILITY_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-05-REPORT-01",
+      "status": "PASS",
+      "detail": "Evidence report exists and is readable.",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-05-META-01",
+      "status": "PASS",
+      "detail": "Expected evidence document ID found.",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-05-META-02",
+      "status": "PASS",
+      "detail": "Recorded report status: PASS — CPU Synthetic Prototype Scope Only",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-06-REPORT-01",
+      "status": "PASS",
+      "detail": "Evidence report exists and is readable.",
+      "evidence": "verification/vp06/VP-06_EVIDENCE_REPORT.md"
+    },
+    {
+      "check_id": "VP-06-META-01",
+      "status": "PASS",
+      "detail": "Expected evidence document ID found.",
+      "evidence": "verification/vp06/VP-06_EVIDENCE_REPORT.md"
+    },
+    {
+      "check_id": "VP-06-META-02",
+      "status": "PASS",
+      "detail": "Recorded report status: PASS",
+      "evidence": "verification/vp06/VP-06_EVIDENCE_REPORT.md"
+    },
+    {
+      "check_id": "VP-01-SRC-01",
+      "status": "PASS",
+      "detail": "Source exists and AST syntax parsing succeeded. The source was not executed.",
+      "evidence": "verification/vp01/parameter_calculator.py"
+    },
+    {
+      "check_id": "VP-02-SRC-02",
+      "status": "PASS",
+      "detail": "Source exists and AST syntax parsing succeeded. The source was not executed.",
+      "evidence": "verification/vp02/tensor_shape_validation.py"
+    },
+    {
+      "check_id": "VP-03-SRC-03",
+      "status": "PASS",
+      "detail": "Source exists and AST syntax parsing succeeded. The source was not executed.",
+      "evidence": "verification/vp03/gqa_rope_validation.py"
+    },
+    {
+      "check_id": "VP-04-SRC-04",
+      "status": "PASS",
+      "detail": "Source exists and AST syntax parsing succeeded. The source was not executed.",
+      "evidence": "verification/vp04/rmsnorm_swiglu_validation.py"
+    },
+    {
+      "check_id": "VP-04-SRC-05",
+      "status": "PASS",
+      "detail": "Source exists and AST syntax parsing succeeded. The source was not executed.",
+      "evidence": "verification/vp04/gradient_audit.py"
+    },
+    {
+      "check_id": "VP-04-SRC-06",
+      "status": "PASS",
+      "detail": "Source exists and AST syntax parsing succeeded. The source was not executed.",
+      "evidence": "verification/vp04/bf16_error_audit.py"
+    },
+    {
+      "check_id": "VP-05-SRC-01",
+      "status": "NOT_VERIFIABLE",
+      "detail": "No standalone source artifact is recorded for this verification group. This is a provenance limitation; it does not prove that the reported test did not run.",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP-06-SRC-07",
+      "status": "PASS",
+      "detail": "Source exists and AST syntax parsing succeeded. The source was not executed.",
+      "evidence": "verification/vp06/vp06_framework_kernel_audit.py"
+    },
+    {
+      "check_id": "VP04-OVERLAP-01",
+      "status": "PASS",
+      "detail": "The report explicitly discloses that the suite counts must not be interpreted as 29 unique test cases.",
+      "evidence": "verification/vp04/VP-04_NUMERICAL_STABILITY_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP05-PROV-01",
+      "status": "PASS",
+      "detail": "Report explicitly records that the 42-case inline source and raw machine-readable log were not retained.",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP05-BATCH-01",
+      "status": "PASS",
+      "detail": "The report records 42 PASS and 0 FAIL. This is a report-level claim, not independently reproducible execution evidence.",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP05-DIM-01",
+      "status": "PASS",
+      "detail": "The report discloses synthetic head dimension 16.",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP05-DIM-02",
+      "status": "PASS",
+      "detail": "The report explicitly states that Candidate head-dimension-128 integration is not established.",
+      "evidence": "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md"
+    },
+    {
+      "check_id": "VP06-JSON-01",
+      "status": "PASS",
+      "detail": "VP-06 runtime JSON parses successfully.",
+      "evidence": "verification/vp06/VP-06_RUNTIME_RESULTS.json"
+    },
+    {
+      "check_id": "VP06-JSON-02",
+      "status": "PASS",
+      "detail": "VP-06 test IDs are unique.",
+      "evidence": "verification/vp06/VP-06_RUNTIME_RESULTS.json"
+    },
+    {
+      "check_id": "VP06-JSON-03",
+      "status": "PASS",
+      "detail": "Exactly the seven expected VP-06 test IDs are present.",
+      "evidence": "verification/vp06/VP-06_RUNTIME_RESULTS.json"
+    },
+    {
+      "check_id": "VP06-JSON-04",
+      "status": "PASS",
+      "detail": "All VP-06 records use recognized status values.",
+      "evidence": "verification/vp06/VP-06_RUNTIME_RESULTS.json"
+    },
+    {
+      "check_id": "VP06-JSON-05",
+      "status": "PASS",
+      "detail": "Calculated counters: {'pass_count': 6, 'fail_count': 0, 'blocked_count': 1}; recorded counters: PASS=6, FAIL=0, BLOCKED=1.",
+      "evidence": "verification/vp06/VP-06_RUNTIME_RESULTS.json"
+    },
+    {
+      "check_id": "VP06-CUDA-01",
+      "status": "PASS",
+      "detail": "CUDA unavailable and VP06-GPU-01 BLOCKED are consistent.",
+      "evidence": "verification/vp06/VP-06_RUNTIME_RESULTS.json"
+    },
+    {
+      "check_id": "VP06-RECON-01",
+      "status": "PASS",
+      "detail": "Every VP-06 JSON Test ID and Status matches within the corresponding report table row.",
+      "evidence": "verification/vp06/VP-06_EVIDENCE_REPORT.md"
+    },
+    {
+      "check_id": "VP06-SOURCE-ID-01",
+      "status": "PASS",
+      "detail": "All expected VP-06 Test ID strings are present in the retained source.",
+      "evidence": "verification/vp06/vp06_framework_kernel_audit.py"
+    }
+  ]
+}

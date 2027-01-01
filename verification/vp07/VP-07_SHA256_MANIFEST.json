@@ -1,0 +1,37 @@
+{
+  "document_id": "HZN-TECH-002-VP-EV-007-MANIFEST",
+  "version": "1.0",
+  "generated_utc": "2027-01-01T05:11:04.422010+00:00",
+  "script": {
+    "path": "verification/vp07/vp07_integrated_evidence_audit.py",
+    "sha256": "c9de725abb258ea08bedda5c1e5712cd56fa6c6fffd99d41f301a58fb2e1a93b"
+  },
+  "inputs": {
+    "verification/vp01/VP-01_PARAMETER_ARITHMETIC_EVIDENCE.md": "4cf47234d016b68fb79799ee56fc96aad73ed6826f7fb9930afb772c2e8cb275",
+    "verification/vp01/parameter_calculator.py": "182d83e9754b17b806d1058cc22cd06cfebcbee401988182e7d959629165298b",
+    "verification/vp02/VP-02_TENSOR_SHAPE_EVIDENCE.md": "0195213e94e572fd2d321ad724f248f1231704fb9c9fca6f963d37512b05f459",
+    "verification/vp02/tensor_shape_validation.py": "54cc792839c3e1c3c1c26a995e8a7222b88c1c3a8577efbe3268b40ddb889ddf",
+    "verification/vp03/VP-03_GQA_ROPE_EVIDENCE.md": "61ae746c7308e78b13c3dee7c59a97e33797fde828e5c583615eeba12d373d6a",
+    "verification/vp03/gqa_rope_validation.py": "6aa9bfaef21a7b9ceaae4116b504c079908b95a39da87cd97b997f7bc12caf63",
+    "verification/vp04/VP-04_NUMERICAL_STABILITY_EVIDENCE.md": "3b537004e62b0e2b4308c5ed71a5b5985f39941e8a846277fbcd712b658cc1a1",
+    "verification/vp04/bf16_error_audit.py": "c79db2405651ea0714946d90620554e65bbebc363909ad39af39c3125cc397c6",
+    "verification/vp04/gradient_audit.py": "b0cf3c627bbf28288816d7f90368b903330b297c48696c5ce54760518b6c12fd",
+    "verification/vp04/rmsnorm_swiglu_validation.py": "9a671167bc042f10a37fb902326e4d9c8429f070a25806ea179aaa3556754c8d",
+    "verification/vp05/VP-05_ATTENTION_KV_CACHE_EVIDENCE.md": "df8ce6a3759a97a70b47ec491008e382e433523e5cce238b71cadb8f689e3a1e",
+    "verification/vp06/VP-06_EVIDENCE_REPORT.md": "f8ef4debdeb2e035348cf0b8fced8664fabcad4cc043172f107e59588c94cc3d",
+    "verification/vp06/VP-06_RUNTIME_RESULTS.json": "8887fa1388b3858cbdd6093711f6e4030a9d544665bbf1515d65ec3d49df60c9",
+    "verification/vp06/vp06_framework_kernel_audit.py": "62ff3d0574aa1acad57e248bb5d0b9faffb28d010b21d814dbef5d085699af30"
+  },
+  "outputs": {
+    "verification/vp07/VP-07_INTEGRATED_RESULTS.json": "e8a38b12017a5c2916450b23dc4ea9ce5c4a0ed88b1a80415e44dfbee36b8a93",
+    "verification/vp07/VP-07_EVIDENCE_REGISTER.md": "553e091d4d8329c65f547ee19b374359411fc4a2fb4ee59599bb203066beb285",
+    "verification/vp07/VP-07_GAP_AND_RISK_REGISTER.md": "37be8af8ee04a8c080aa2aeeb449d56eb89ea1270003e265b59e2509d1e12ae3",
+    "verification/vp07/VP-07_FINAL_VERIFICATION_REPORT.md": "31c1921d67121959c3eb2ea67b407be29eb11397a7bd97d9112f1312ccee6b46"
+  },
+  "git": {
+    "commit_sha": "e7c562c3dce4bbcfd6029ab1a6f0968bafda73c3",
+    "working_tree": "DIRTY",
+    "detail": null
+  },
+  "note": "The manifest hashes the script, existing input files and primary generated outputs. It does not hash itself."
+}
