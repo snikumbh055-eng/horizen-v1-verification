@@ -138,4 +138,3 @@ This result means the inspected repository evidence passed the corrected integri
 - No verification experiment was rerun.
 - No commit or push is authorized by this report.
 - Any commit or push of this report requires separate user authorization.
-
